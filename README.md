@@ -9,7 +9,6 @@ Landing page para **Scence** (artículos de limpieza).
 ## Instalar y correr
 
 ```bash
-cd web
 npm install
 npm run dev
 ```
@@ -20,7 +19,7 @@ Podés configurar los links por variables de entorno o editando `src/App.jsx`.
 
 ### Opción A: `.env` (recomendado)
 
-Creá un archivo `web/.env` con:
+Creá un archivo `.env` en la raíz del proyecto con:
 
 ```bash
 VITE_WHATSAPP_URL=https://api.whatsapp.com/send?phone=541130093062&text=Hola%20Scence!!%20Quiero%20hacer%20un%20pedido%2Fconsulta

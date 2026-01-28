@@ -1,0 +1,6 @@
+# Robots para Scence – https://scence.com.ar
+User-agent: *
+Allow: /
+
+# Sitemap (reemplazá la URL si tu dominio es distinto)
+Sitemap: https://scence.com.ar/sitemap.xml
